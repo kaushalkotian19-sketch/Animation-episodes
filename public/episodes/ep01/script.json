@@ -1,0 +1,829 @@
+{
+  "meta": {
+    "id": "ep01",
+    "episode": "EP01",
+    "title": "The Reflection Corridor",
+    "subtitle": "Pilot Sequence — Hybrid 2.5D Test",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration": 33,
+    "assetBase": "/episodes/ep01"
+  },
+  "defaults": {
+    "mouthOpenThreshold": 0.085,
+    "passAsset": "fx/pass_cyan.png",
+    "ambientAudio": {
+      "id": "sfx_ambient_drone",
+      "src": "audio/sfx_ambient_drone.mp3",
+      "fallbackSynth": "ambient_hum",
+      "gain": 0.22
+    }
+  },
+  "characters": {
+    "ren": {
+      "name": "Ren",
+      "color": "#e8b366",
+      "slots": {
+        "idle": "chars/ren_idle.png",
+        "mouth_closed": "chars/ren_mouth_closed.png",
+        "mouth_open": "chars/ren_mouth_open.png",
+        "blink": "chars/ren_blink.png",
+        "scared": "chars/ren_scared.png",
+        "doppelganger": "chars/ren_doppelganger.png"
+      }
+    }
+  },
+  "shots": [
+    {
+      "id": "shot_01",
+      "label": "01",
+      "title": "After Bell",
+      "start": 0,
+      "end": 5.5,
+      "world": "real",
+      "background": {
+        "id": "bg_corridor_east",
+        "src": "bg/hallway_east.png",
+        "label": "hallway_east.png",
+        "scene": "corridor",
+        "signage": [
+          {
+            "text": "ANNEX 3-B",
+            "subtext": "OLD ART WING · CLOSED 19:00",
+            "x": 960,
+            "y": 192,
+            "width": 320,
+            "height": 84,
+            "bg": "#1e222a",
+            "border": "#8d7b63",
+            "color": "#efe2cb"
+          },
+          {
+            "text": "EXIT ←",
+            "subtext": "STAIRWELL A",
+            "x": 405,
+            "y": 238,
+            "width": 168,
+            "height": 58,
+            "bg": "#183327",
+            "border": "#4fa07b",
+            "color": "#d6f5e6"
+          }
+        ]
+      },
+      "mirrorZone": {
+        "enabled": true,
+        "x": 1185,
+        "y": 250,
+        "width": 270,
+        "height": 470,
+        "radius": 10,
+        "intensity": 0.14,
+        "label": "corridor_mirror"
+      },
+      "portraits": [
+        {
+          "id": "portrait_founder",
+          "label": "Founder Portrait",
+          "x": 470,
+          "y": 430,
+          "width": 152,
+          "height": 204,
+          "eyeOffsetY": -16,
+          "eyeSpacing": 30,
+          "eyeWidth": 20,
+          "eyeHeight": 10,
+          "lookMode": "track",
+          "blinkRate": 4.2,
+          "irisColor": "#7f92a3"
+        }
+      ],
+      "camera": {
+        "keyframes": [
+          { "t": 0, "zoom": 1.0, "panX": -26, "panY": 8, "shake": 0.0, "ease": "linear" },
+          { "t": 5.5, "zoom": 1.08, "panX": 14, "panY": -10, "shake": 0.0, "ease": "easeInOut" }
+        ]
+      },
+      "characters": [
+        {
+          "id": "ren",
+          "slot": "idle",
+          "x": 850,
+          "y": 1058,
+          "scale": 1.0,
+          "flipX": false,
+          "blink": true,
+          "sway": 1.0,
+          "expressionCues": []
+        }
+      ],
+      "props": [
+        {
+          "id": "fg_doorframe_left",
+          "src": "props/fg_doorframe_left.png",
+          "label": "fg_doorframe_left.png",
+          "kind": "doorframe_left",
+          "x": 80,
+          "y": 540,
+          "scale": 1.0,
+          "parallax": 1.2,
+          "opacity": 0.92
+        }
+      ],
+      "dust": {
+        "count": 46,
+        "speed": 0.65,
+        "opacity": 0.42
+      },
+      "fx": {
+        "chalkBursts": [],
+        "inkCapsule": { "active": false },
+        "worldFlash": false,
+        "glitchAt": []
+      },
+      "dialogue": [
+        {
+          "id": "d01_ren",
+          "characterId": "ren",
+          "speaker": "Ren",
+          "text": "The hallway shouldn't be this quiet after seven...",
+          "start": 0.9,
+          "end": 4.6,
+          "audio": "audio/d01_ren.mp3",
+          "synthPitch": 172
+        }
+      ],
+      "sfx": [
+        {
+          "id": "sfx_step_01",
+          "name": "Footsteps",
+          "at": 0.35,
+          "duration": 0.85,
+          "gain": 0.36,
+          "audio": "audio/sfx_footstep.wav",
+          "fallbackSynth": "footstep"
+        },
+        {
+          "id": "sfx_step_02",
+          "name": "Footsteps",
+          "at": 1.15,
+          "duration": 0.85,
+          "gain": 0.28,
+          "audio": "audio/sfx_footstep.wav",
+          "fallbackSynth": "footstep"
+        }
+      ]
+    },
+    {
+      "id": "shot_02",
+      "label": "02",
+      "title": "The Old Mirror",
+      "start": 5.5,
+      "end": 11,
+      "world": "real",
+      "background": {
+        "id": "bg_mirror_alcove",
+        "src": "bg/mirror_alcove.png",
+        "label": "mirror_alcove.png",
+        "scene": "alcove",
+        "signage": [
+          {
+            "text": "ROOM 304",
+            "subtext": "DO NOT OPEN AFTER DUSK",
+            "x": 540,
+            "y": 235,
+            "width": 290,
+            "height": 78,
+            "bg": "#1e222a",
+            "border": "#967e5f",
+            "color": "#f2e5ce"
+          }
+        ]
+      },
+      "mirrorZone": {
+        "enabled": true,
+        "x": 850,
+        "y": 170,
+        "width": 470,
+        "height": 680,
+        "radius": 14,
+        "intensity": 0.42,
+        "label": "tall_wall_mirror"
+      },
+      "portraits": [
+        {
+          "id": "portrait_alcove",
+          "label": "Hallway Portrait",
+          "x": 380,
+          "y": 465,
+          "width": 168,
+          "height": 224,
+          "eyeOffsetY": -18,
+          "eyeSpacing": 33,
+          "eyeWidth": 22,
+          "eyeHeight": 11,
+          "lookMode": "dart",
+          "blinkRate": 3.4,
+          "irisColor": "#8b9eb0"
+        }
+      ],
+      "camera": {
+        "keyframes": [
+          { "t": 0, "zoom": 1.06, "panX": 20, "panY": -8, "shake": 0.0, "ease": "easeOut" },
+          { "t": 3.2, "zoom": 1.18, "panX": 135, "panY": -28, "shake": 0.14, "ease": "easeInOut" },
+          { "t": 5.5, "zoom": 1.24, "panX": 152, "panY": -34, "shake": 0.25, "ease": "easeIn" }
+        ]
+      },
+      "characters": [
+        {
+          "id": "ren",
+          "slot": "idle",
+          "x": 700,
+          "y": 1068,
+          "scale": 1.08,
+          "flipX": false,
+          "blink": true,
+          "sway": 0.8,
+          "expressionCues": [
+            { "at": 3.9, "slot": "scared", "duration": 1.6 }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "fg_chalk_tray",
+          "src": "props/fg_chalk_tray.png",
+          "label": "fg_chalk_tray.png",
+          "kind": "chalk_tray",
+          "x": 1560,
+          "y": 935,
+          "scale": 1.0,
+          "parallax": 1.22,
+          "opacity": 0.94
+        }
+      ],
+      "dust": {
+        "count": 56,
+        "speed": 0.85,
+        "opacity": 0.48
+      },
+      "fx": {
+        "chalkBursts": [
+          { "at": 3.3, "x": 1160, "y": 760, "count": 90, "spread": 2.4, "power": 1.0 }
+        ],
+        "inkCapsule": { "active": false },
+        "worldFlash": false,
+        "glitchAt": [4.9]
+      },
+      "dialogue": [
+        {
+          "id": "d02_ren",
+          "characterId": "ren",
+          "speaker": "Ren",
+          "text": "Wait... that sign on the wall. Did the glass just ripple?",
+          "start": 0.7,
+          "end": 4.9,
+          "audio": "audio/d02_ren.mp3",
+          "synthPitch": 182
+        }
+      ],
+      "sfx": [
+        {
+          "id": "sfx_ripple_01",
+          "name": "Mercury Ripple",
+          "at": 1.4,
+          "duration": 2.8,
+          "gain": 0.34,
+          "audio": "audio/sfx_mirror_ripple.wav",
+          "fallbackSynth": "mirror_ripple"
+        },
+        {
+          "id": "sfx_chalk_01",
+          "name": "Chalk Dust Burst",
+          "at": 3.3,
+          "duration": 1.1,
+          "gain": 0.35,
+          "audio": "audio/sfx_chalk_burst.wav",
+          "fallbackSynth": "chalk_burst"
+        }
+      ]
+    },
+    {
+      "id": "shot_03",
+      "label": "03",
+      "title": "Cross Over",
+      "start": 11,
+      "end": 17,
+      "world": "mirror",
+      "background": {
+        "id": "bg_mirror_alcove",
+        "src": "bg/mirror_alcove.png",
+        "label": "mirror_alcove.png",
+        "scene": "alcove",
+        "signage": [
+          {
+            "text": "ROOM 304",
+            "subtext": "DO NOT OPEN AFTER DUSK",
+            "x": 540,
+            "y": 235,
+            "width": 290,
+            "height": 78,
+            "bg": "#15202b",
+            "border": "#6da6c8",
+            "color": "#d8eefa"
+          },
+          {
+            "text": "KEEP OUT",
+            "subtext": "MIRROR WING",
+            "x": 1525,
+            "y": 300,
+            "width": 210,
+            "height": 68,
+            "bg": "#131c26",
+            "border": "#5f8fae",
+            "color": "#cfe7f5"
+          }
+        ]
+      },
+      "mirrorZone": {
+        "enabled": true,
+        "x": 815,
+        "y": 145,
+        "width": 520,
+        "height": 725,
+        "radius": 14,
+        "intensity": 0.92,
+        "label": "mercury_portal"
+      },
+      "portraits": [
+        {
+          "id": "portrait_alcove",
+          "label": "Hallway Portrait",
+          "x": 380,
+          "y": 465,
+          "width": 168,
+          "height": 224,
+          "eyeOffsetY": -18,
+          "eyeSpacing": 33,
+          "eyeWidth": 22,
+          "eyeHeight": 11,
+          "lookMode": "dart",
+          "blinkRate": 5.5,
+          "irisColor": "#7cd3f6"
+        }
+      ],
+      "camera": {
+        "keyframes": [
+          { "t": 0, "zoom": 1.12, "panX": 90, "panY": -18, "shake": 0.65, "ease": "easeOut" },
+          { "t": 1.8, "zoom": 1.05, "panX": 45, "panY": -6, "shake": 0.18, "ease": "easeOut" },
+          { "t": 6, "zoom": 1.16, "panX": 110, "panY": -26, "shake": 0.34, "ease": "easeInOut" }
+        ]
+      },
+      "characters": [
+        {
+          "id": "ren",
+          "slot": "scared",
+          "x": 680,
+          "y": 1072,
+          "scale": 1.1,
+          "flipX": false,
+          "blink": false,
+          "sway": 0.5,
+          "expressionCues": []
+        }
+      ],
+      "props": [
+        {
+          "id": "fg_shards_top",
+          "src": "props/fg_shards_top.png",
+          "label": "fg_shards_top.png",
+          "kind": "shards",
+          "x": 1680,
+          "y": 240,
+          "scale": 1.05,
+          "parallax": 1.28,
+          "opacity": 0.85
+        }
+      ],
+      "dust": {
+        "count": 72,
+        "speed": 1.1,
+        "opacity": 0.55
+      },
+      "fx": {
+        "chalkBursts": [],
+        "inkCapsule": { "active": false },
+        "worldFlash": true,
+        "glitchAt": [0.12, 3.8]
+      },
+      "dialogue": [
+        {
+          "id": "d03_ren",
+          "characterId": "ren",
+          "speaker": "Ren",
+          "text": "My reflection... it's not blinking with me.",
+          "start": 1.0,
+          "end": 5.1,
+          "audio": "audio/d03_ren.mp3",
+          "synthPitch": 198
+        }
+      ],
+      "sfx": [
+        {
+          "id": "sfx_stinger_01",
+          "name": "World Flip Stinger",
+          "at": 0.0,
+          "duration": 2.4,
+          "gain": 0.42,
+          "audio": "audio/sfx_stinger.wav",
+          "fallbackSynth": "stinger"
+        },
+        {
+          "id": "sfx_heart_01",
+          "name": "Heartbeat",
+          "at": 1.6,
+          "duration": 1.1,
+          "gain": 0.45,
+          "audio": "audio/sfx_heartbeat.wav",
+          "fallbackSynth": "heartbeat"
+        },
+        {
+          "id": "sfx_heart_02",
+          "name": "Heartbeat",
+          "at": 3.0,
+          "duration": 1.1,
+          "gain": 0.48,
+          "audio": "audio/sfx_heartbeat.wav",
+          "fallbackSynth": "heartbeat"
+        },
+        {
+          "id": "sfx_heart_03",
+          "name": "Heartbeat",
+          "at": 4.4,
+          "duration": 1.1,
+          "gain": 0.52,
+          "audio": "audio/sfx_heartbeat.wav",
+          "fallbackSynth": "heartbeat"
+        }
+      ]
+    },
+    {
+      "id": "shot_04",
+      "label": "04",
+      "title": "Portrait Eyes",
+      "start": 17,
+      "end": 23,
+      "world": "mirror",
+      "background": {
+        "id": "bg_gallery_wall",
+        "src": "bg/gallery_wall.png",
+        "label": "gallery_wall.png",
+        "scene": "gallery",
+        "signage": [
+          {
+            "text": "SILENCE",
+            "subtext": "CLASS OF 1998",
+            "x": 960,
+            "y": 165,
+            "width": 250,
+            "height": 68,
+            "bg": "#111a24",
+            "border": "#5f8fae",
+            "color": "#d4ebfa"
+          }
+        ]
+      },
+      "mirrorZone": {
+        "enabled": true,
+        "x": 1150,
+        "y": 180,
+        "width": 440,
+        "height": 660,
+        "radius": 14,
+        "intensity": 1.0,
+        "label": "doppelganger_glass"
+      },
+      "portraits": [
+        {
+          "id": "portrait_close",
+          "label": "Watcher Portrait",
+          "x": 620,
+          "y": 465,
+          "width": 280,
+          "height": 370,
+          "eyeOffsetY": -34,
+          "eyeSpacing": 58,
+          "eyeWidth": 38,
+          "eyeHeight": 20,
+          "lookMode": "snap_to_camera",
+          "blinkRate": 9.0,
+          "irisColor": "#63d2ff"
+        }
+      ],
+      "camera": {
+        "keyframes": [
+          { "t": 0, "zoom": 1.06, "panX": -85, "panY": -14, "shake": 0.25, "ease": "easeOut" },
+          { "t": 2.4, "zoom": 1.24, "panX": -155, "panY": -38, "shake": 0.42, "ease": "easeInOut" },
+          { "t": 4.0, "zoom": 1.12, "panX": 95, "panY": -16, "shake": 0.72, "ease": "easeIn" },
+          { "t": 6, "zoom": 1.28, "panX": 145, "panY": -28, "shake": 0.48, "ease": "easeOut" }
+        ]
+      },
+      "characters": [
+        {
+          "id": "ren",
+          "slot": "doppelganger",
+          "x": 1370,
+          "y": 1068,
+          "scale": 1.14,
+          "flipX": true,
+          "blink": false,
+          "sway": 0.4,
+          "expressionCues": []
+        }
+      ],
+      "props": [
+        {
+          "id": "fg_lantern_right",
+          "src": "props/fg_lantern_right.png",
+          "label": "fg_lantern_right.png",
+          "kind": "lantern",
+          "x": 185,
+          "y": 290,
+          "scale": 1.05,
+          "parallax": 1.25,
+          "opacity": 0.9
+        }
+      ],
+      "dust": {
+        "count": 88,
+        "speed": 1.35,
+        "opacity": 0.62
+      },
+      "fx": {
+        "chalkBursts": [
+          { "at": 2.5, "x": 860, "y": 540, "count": 120, "spread": 3.0, "power": 1.25 }
+        ],
+        "inkCapsule": { "active": false },
+        "worldFlash": false,
+        "glitchAt": [2.5, 4.1]
+      },
+      "dialogue": [
+        {
+          "id": "d04_ren",
+          "characterId": "ren",
+          "speaker": "???",
+          "text": "Who is standing behind the glass?",
+          "start": 1.1,
+          "end": 4.9,
+          "audio": "audio/d04_doppel.mp3",
+          "synthPitch": 144
+        }
+      ],
+      "sfx": [
+        {
+          "id": "sfx_chalk_02",
+          "name": "Chalk Cloud Burst",
+          "at": 2.5,
+          "duration": 1.3,
+          "gain": 0.42,
+          "audio": "audio/sfx_chalk_burst.wav",
+          "fallbackSynth": "chalk_burst"
+        },
+        {
+          "id": "sfx_ripple_02",
+          "name": "Deep Mercury Surge",
+          "at": 3.9,
+          "duration": 2.0,
+          "gain": 0.44,
+          "audio": "audio/sfx_mirror_ripple.wav",
+          "fallbackSynth": "mirror_ripple"
+        }
+      ]
+    },
+    {
+      "id": "shot_05",
+      "label": "05",
+      "title": "Ink Capsule",
+      "start": 23,
+      "end": 28.5,
+      "world": "mirror",
+      "background": {
+        "id": "bg_mirror_alcove",
+        "src": "bg/mirror_alcove.png",
+        "label": "mirror_alcove.png",
+        "scene": "alcove",
+        "signage": []
+      },
+      "mirrorZone": {
+        "enabled": true,
+        "x": 700,
+        "y": 180,
+        "width": 520,
+        "height": 700,
+        "radius": 14,
+        "intensity": 0.78,
+        "label": "void_mirror"
+      },
+      "portraits": [],
+      "camera": {
+        "keyframes": [
+          { "t": 0, "zoom": 1.16, "panX": 0, "panY": 0, "shake": 0.48, "ease": "easeOut" },
+          { "t": 2.7, "zoom": 1.04, "panX": 0, "panY": -12, "shake": 0.08, "ease": "easeInOut" },
+          { "t": 5.5, "zoom": 1.14, "panX": 0, "panY": -18, "shake": 0.14, "ease": "easeIn" }
+        ]
+      },
+      "characters": [
+        {
+          "id": "ren",
+          "slot": "scared",
+          "x": 960,
+          "y": 1075,
+          "scale": 1.1,
+          "flipX": false,
+          "blink": false,
+          "sway": 0.35,
+          "expressionCues": []
+        }
+      ],
+      "props": [],
+      "dust": {
+        "count": 32,
+        "speed": 0.4,
+        "opacity": 0.3
+      },
+      "fx": {
+        "chalkBursts": [],
+        "inkCapsule": {
+          "active": true,
+          "fadeIn": 0.65,
+          "fadeOut": 0.55,
+          "passX": 960,
+          "passY": 520,
+          "passScale": 1.08,
+          "pulseSpeed": 2.4,
+          "label": "pass_cyan.png"
+        },
+        "worldFlash": false,
+        "glitchAt": [0.05]
+      },
+      "dialogue": [
+        {
+          "id": "d05_ren",
+          "characterId": "ren",
+          "speaker": "Ren",
+          "text": "Keep the pass lit. Don't let it go dark.",
+          "start": 1.0,
+          "end": 4.6,
+          "audio": "audio/d05_ren.mp3",
+          "synthPitch": 165
+        }
+      ],
+      "sfx": [
+        {
+          "id": "sfx_ink_01",
+          "name": "Ink Blackout",
+          "at": 0.0,
+          "duration": 1.6,
+          "gain": 0.5,
+          "audio": "audio/sfx_ink_blackout.wav",
+          "fallbackSynth": "ink_blackout"
+        },
+        {
+          "id": "sfx_pass_01",
+          "name": "Cyan Pass Shimmer",
+          "at": 0.65,
+          "duration": 3.8,
+          "gain": 0.32,
+          "audio": "audio/sfx_pass_glow.wav",
+          "fallbackSynth": "pass_glow"
+        }
+      ]
+    },
+    {
+      "id": "shot_06",
+      "label": "06",
+      "title": "Snap Back",
+      "start": 28.5,
+      "end": 33,
+      "world": "real",
+      "background": {
+        "id": "bg_corridor_east",
+        "src": "bg/hallway_east.png",
+        "label": "hallway_east.png",
+        "scene": "corridor",
+        "signage": [
+          {
+            "text": "ANNEX 3-B",
+            "subtext": "OLD ART WING · CLOSED 19:00",
+            "x": 960,
+            "y": 192,
+            "width": 320,
+            "height": 84,
+            "bg": "#1e222a",
+            "border": "#8d7b63",
+            "color": "#efe2cb"
+          }
+        ]
+      },
+      "mirrorZone": {
+        "enabled": true,
+        "x": 1185,
+        "y": 250,
+        "width": 270,
+        "height": 470,
+        "radius": 10,
+        "intensity": 0.24,
+        "label": "corridor_mirror"
+      },
+      "portraits": [
+        {
+          "id": "portrait_founder",
+          "label": "Founder Portrait",
+          "x": 470,
+          "y": 430,
+          "width": 152,
+          "height": 204,
+          "eyeOffsetY": -16,
+          "eyeSpacing": 30,
+          "eyeWidth": 20,
+          "eyeHeight": 10,
+          "lookMode": "track",
+          "blinkRate": 4.2,
+          "irisColor": "#7f92a3"
+        }
+      ],
+      "camera": {
+        "keyframes": [
+          { "t": 0, "zoom": 1.18, "panX": 22, "panY": -14, "shake": 0.55, "ease": "easeOut" },
+          { "t": 1.5, "zoom": 1.03, "panX": 0, "panY": 0, "shake": 0.08, "ease": "easeOut" },
+          { "t": 4.5, "zoom": 1.0, "panX": -18, "panY": 4, "shake": 0.0, "ease": "easeInOut" }
+        ]
+      },
+      "characters": [
+        {
+          "id": "ren",
+          "slot": "scared",
+          "x": 860,
+          "y": 1062,
+          "scale": 1.02,
+          "flipX": false,
+          "blink": true,
+          "sway": 0.9,
+          "expressionCues": [
+            { "at": 2.4, "slot": "idle", "duration": 2.5 }
+          ]
+        }
+      ],
+      "props": [
+        {
+          "id": "fg_doorframe_left",
+          "src": "props/fg_doorframe_left.png",
+          "label": "fg_doorframe_left.png",
+          "kind": "doorframe_left",
+          "x": 80,
+          "y": 540,
+          "scale": 1.0,
+          "parallax": 1.2,
+          "opacity": 0.92
+        }
+      ],
+      "dust": {
+        "count": 44,
+        "speed": 0.5,
+        "opacity": 0.38
+      },
+      "fx": {
+        "chalkBursts": [
+          { "at": 0.25, "x": 1080, "y": 650, "count": 56, "spread": 2.0, "power": 0.72 }
+        ],
+        "inkCapsule": { "active": false },
+        "worldFlash": true,
+        "glitchAt": [3.9]
+      },
+      "dialogue": [
+        {
+          "id": "d06_ren",
+          "characterId": "ren",
+          "speaker": "Ren",
+          "text": "...I still have the pass. Was I ever back?",
+          "start": 0.85,
+          "end": 3.85,
+          "audio": "audio/d06_ren.mp3",
+          "synthPitch": 168
+        }
+      ],
+      "sfx": [
+        {
+          "id": "sfx_return_01",
+          "name": "Return Flash",
+          "at": 0.0,
+          "duration": 1.4,
+          "gain": 0.34,
+          "audio": "audio/sfx_pass_glow.wav",
+          "fallbackSynth": "pass_glow"
+        }
+      ]
+    }
+  ]
+}
